@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: bshipAlong
+  datasource:
+    url: jdbc:h2:mem:bshipalong;DB_CLOSE_DELAY=-1
+    username: sa
+    password: ""
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate #none, validate, update, create, create-drop
+    show-sql: true
+  flyway:
+    enabled: true
+app:
+  storage:
+    avatars-path: ./data/local
+    type: local
+  # Origen de desarrollo exacto autorizado para CORS; sobrescribir por
+  # entorno (APP_CORS_ALLOWEDORIGIN) cuando cambie el del cliente.
+  cors:
+    allowed-origin: http://localhost:5173

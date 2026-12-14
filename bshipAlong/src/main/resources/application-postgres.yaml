@@ -1,0 +1,5 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:15432/bshipalong}
+    username: ${DB_USER:bship}
+    password: ${DB_PASSWORD:bship}
